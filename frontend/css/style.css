@@ -1,0 +1,36 @@
+body {
+  padding: 18px;
+  background: #f8f9fa;
+}
+
+.service-card {
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.price-label {
+  font-weight: 700;
+}
+
+.small-muted {
+  font-size: .9rem;
+  color: #666;
+}
+
+.badge-request {
+  background: #ffdf5d;
+  color: #333;
+  padding: 3px 6px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.developer-queue {
+  background: #fff;
+  border: 1px dashed #ccc;
+  padding: 10px;
+  border-radius: 6px;
+}
